@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Negative and boundary scenarios only -->
+<suite name="OrangeHRM PIM Negative and Boundary" verbose="1">
+    <listeners>
+        <listener class-name="com.orangehrm.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Negative and Boundary">
+        <groups>
+            <run>
+                <include name="negative"/>
+                <include name="boundary"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.orangehrm.automation.tests"/>
+        </packages>
+    </test>
+</suite>
