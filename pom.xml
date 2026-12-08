@@ -17,6 +17,8 @@
         <selenium.version>4.25.0</selenium.version>
         <testng.version>7.10.2</testng.version>
         <extentreports.version>5.1.2</extentreports.version>
+        <allure.version>2.29.0</allure.version>
+        <aspectj.version>1.9.22</aspectj.version>
 
         <!-- Default suite file (under src/test/resources/suites). Override: -Dsuite=testng-smoke.xml -->
         <suite>testng.xml</suite>
@@ -38,6 +40,19 @@
             <artifactId>extentreports</artifactId>
             <version>${extentreports.version}</version>
         </dependency>
+
+        <!-- Allure reporting -->
+        <dependency>
+            <groupId>io.qameta.allure</groupId>
+            <artifactId>allure-testng</artifactId>
+            <version>${allure.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.aspectj</groupId>
+            <artifactId>aspectjweaver</artifactId>
+            <version>${aspectj.version}</version>
+            <scope>runtime</scope>
+        </dependency>
     </dependencies>
 
     <build>
@@ -55,6 +70,14 @@
                     <suiteXmlFiles>
                         <suiteXmlFile>src/test/resources/suites/${suite}</suiteXmlFile>
                     </suiteXmlFiles>
+                    <!-- Lets Allure record @Step methods (AspectJ agent) -->
+                    <argLine>
+                        -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
+                    </argLine>
+                    <!-- Allure writes its result files here -->
+                    <systemPropertyVariables>
+                        <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
+                    </systemPropertyVariables>
                     <!-- -Dbrowser, -Dheadless, -Dbase.url etc. given on the mvn command line
                          are forwarded to the test JVM automatically. -->
                 </configuration>
