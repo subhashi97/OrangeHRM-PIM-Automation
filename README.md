@@ -11,7 +11,6 @@ https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 |---|---|
 | `docs/Automation_Test_Plan.md` | Scope, objectives, approach, execution strategy, risks |
 | `docs/Test_Cases.md` / `Test_Cases.csv` | 48 automated + 3 manual cases (positive, negative, edge) |
-| `docs/GIT_WORKFLOW.md` | Branching, commits, pull requests |
 | `src/main/java/.../pages` | Page objects (all locators and UI actions) |
 | `src/main/java/.../utils`, `config`, `driver`, `listeners` | Reusable components |
 | `src/test/java/.../tests` | Test classes (scenarios + assertions only) |
