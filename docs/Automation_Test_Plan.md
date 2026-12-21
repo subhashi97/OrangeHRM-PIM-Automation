@@ -1,12 +1,12 @@
 # Automation Test Plan — OrangeHRM Demo (Login > PIM > Logout)
 
-| | |
-|---|---|
-| **Application under test** | https://opensource-demo.orangehrmlive.com/web/index.php/auth/login |
-| **Document owner** | QA Team |
-| **Version** | 1.0 |
-| **Date** | 6 November 2026 |
-| **Related documents** | `Test_Cases.md` / `Test_Cases.csv`, `../README.md`, `GIT_WORKFLOW.md` |
+| |                                                                      |
+|---|----------------------------------------------------------------------|
+| **Application under test** | https://opensource-demo.orangehrmlive.com/web/index.php/auth/login   |
+| **Document owner** | subhashini Lakshani                                                  |
+| **Version** | 1.0                                                                  |
+| **Date** | 6 November 2026                                                      |
+| **Related documents** | `Test_Cases.md` / `Test_Cases.csv`, `../README.md` |
 
 ## 1. Purpose and objectives
 
@@ -114,8 +114,8 @@ TestNG assertions with meaningful messages. Each run produces an **Extent HTML r
 1. This test plan.
 2. Test case design — `Test_Cases.md` and `Test_Cases.csv` (48 automated + 3 manual/future cases; positive, negative, edge).
 3. Automation framework and tests (this repository).
-4. Documentation — `README.md` (setup and execution), `GIT_WORKFLOW.md`.
-5. Execution reports (Extent HTML + Surefire).
+4. Documentation — `README.md` (setup and execution).
+5. Execution reports (allure).
 
 ## 9. Schedule
 
@@ -127,14 +127,8 @@ TestNG assertions with meaningful messages. Each run produces an **Extent HTML r
 | PIM Reports, Custom Fields automated; CI added | Week 3–4 |
 | Coursera specialization completed | **4 December 2026** |
 
-## 10. Roles
 
-| Role | Responsibility |
-|---|---|
-| QA engineer (author) | Design cases, write page objects and tests, keep docs current, open pull requests |
-| Reviewer (peer QA / lead) | Review pull requests against the checklist in `GIT_WORKFLOW.md` |
-
-## 11. Maintenance and next steps
+## 10. Maintenance and next steps
 - Add a retry-on-failure analyzer only if genuine environment flakiness is observed (avoid hiding real defects).
 - Introduce data-driven tests (CSV/Excel/JSON) when the number of input combinations grows.
 - Extend to other OrangeHRM modules using the same page-object structure.

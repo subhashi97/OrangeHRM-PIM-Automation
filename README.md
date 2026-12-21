@@ -1,5 +1,4 @@
 # OrangeHRM PIM Automation Framework
-Hi.
 Selenium WebDriver · Java · Maven · TestNG · Page Object Model
 
 Automates **Login → PIM (Add Employee, Employee List, Reports, Configuration › Custom Fields) → Logout** on
@@ -70,6 +69,7 @@ Any key in `config.properties` can be overridden with `-Dkey=value`
 
 After a run:
 
+- **Allure reports:** `target/allure-reports/`
 - **Extent HTML report:** `target/extent-report/ExtentReport.html` (groups, steps, embedded failure screenshots)
 - **Failure screenshots:** `target/screenshots/`
 - **TestNG / Surefire reports:** `target/surefire-reports/`
@@ -125,6 +125,4 @@ Assert.assertEquals(details.getEmployeeName(), first + " " + last);
 | `TimeoutException` on many tests | Demo site slow/down — check it in a browser; raise `-Dexplicit.wait.seconds=40` |
 | Tests fail with "already exists" on custom fields | Remove leftover fields on Custom Fields page |
 
-## Git
 
-See `docs/GIT_WORKFLOW.md` for branch names, commit style and the pull-request checklist.
